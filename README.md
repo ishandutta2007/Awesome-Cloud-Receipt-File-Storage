@@ -23,35 +23,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-- **[Google Drive (Google Workspace)](https://google.com)**  
-  Cloud file storage and real-time collaborative document workspace with AI-powered search and enterprise access controls.
-
-- **[Microsoft OneDrive for Business](https://microsoft.com)**  
-  Enterprise cloud storage and file sync platform tightly integrated with Microsoft 365, SharePoint, and granular DLP compliance.
-
-- **[Dropbox Business](https://dropbox.com)**  
-  Team file synchronization, cloud storage, and secure external file sharing platform with version history and e-signature workflows.
-
-- **[Box](https://box.com)**  
-  Intelligent cloud content management platform engineered for enterprise security, automated governance, and workflow automation.
-
-- **[Xero Files](https://xero.com)**  
-  Built-in cloud document and receipt inbox inside Xero allowing businesses to email, upload, and attach source files directly to accounting transactions.
-
-- **[Hubdoc](https://hubdoc.com)**  
-  Automated receipt and bill capture tool (owned by Xero) that fetches vendor statements and extracts key financial data via OCR.
-
-- **[Dext](https://dext.com)**  
-  Pre-accounting bookkeeping automation platform that captures receipts, invoices, and bank statements with line-item OCR extraction.
-
-- **[Egnyte](https://egnyte.com)**  
-  Unified cloud content governance and hybrid file server replacement built for regulated industries and large unstructured datasets.
-
-- **[DocuWare](https://docuware.com)**  
-  Cloud document management and workflow automation suite digitizing accounts payable, invoice routing, and archival compliance.
-
-- **[Laserfiche](https://laserfiche.com)**  
-  Enterprise content management (ECM) platform combining intelligent document capture, low-code process automation, and records management.
+| Product | Description | Starting Price | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft OneDrive for Business](https://microsoft.com)** | Enterprise cloud storage and file sync platform tightly integrated with Microsoft 365, SharePoint, and granular DLP compliance. | $6.00–$7.00/user/mo (Microsoft 365 Business Basic, annual) | 30-day free trial (full Business Basic/Standard features; credit card required) | ~$3T+ Market Cap (~$240B+ Annual Revenue) |
+| **[Google Drive (Google Workspace)](https://google.com)** | Cloud file storage and real-time collaborative document workspace with AI-powered search and enterprise access controls. | $7.00/user/mo (Business Starter, annual) | 14-day free trial (up to 10 users; credit card required) | ~$2T+ Market Cap (~$300B+ Annual Revenue) |
+| **[Xero Files](https://xero.com)** | Built-in cloud document and receipt inbox inside Xero allowing businesses to email, upload, and attach source files directly to accounting transactions. | $15.00–$27.00/mo (Early / Starter plan) | 30-day free trial (full feature access; no credit card required) | ~$9B–$13.5B Market Cap (~$1.9B–$2.2B Annual Revenue) |
+| **[Hubdoc](https://hubdoc.com)** | Automated receipt and bill capture tool (owned by Xero) that fetches vendor statements and extracts key financial data via OCR. | $12.00/mo standalone (or $0 with paid Xero plan) | 30-day free trial (no credit card required) | ~$9B–$13.5B Market Cap (Xero subsidiary) |
+| **[Dropbox Business](https://dropbox.com)** | Team file synchronization, cloud storage, and secure external file sharing platform with version history and e-signature workflows. | $15.00/user/mo (Standard, annual, min. 3 users) | 30-day free trial for teams (plus 2 GB free-forever Basic individual plan) | ~$2.52B Annual Revenue |
+| **[Box](https://box.com)** | Intelligent cloud content management platform engineered for enterprise security, automated governance, and workflow automation. | $5.00/user/mo (Business Starter, annual, min. 3 users) | 14-day free trial for business (plus 10 GB free-forever Individual plan, 250 MB/file limit) | ~$6.5B–$6.7B Market Cap (~$1.2B Annual Revenue) |
+| **[Egnyte](https://egnyte.com)** | Unified cloud content governance and hybrid file server replacement built for regulated industries and large unstructured datasets. | $22.00/user/mo (Business plan, annual) | 15-day free trial (no credit card required) | ~$1.5B Valuation (~$200M–$250M+ ARR) |
+| **[Dext](https://dext.com)** | Pre-accounting bookkeeping automation platform that captures receipts, invoices, and bank statements with line-item OCR extraction. | $25.00–$31.00/mo (Entry Business, ~5 users, ~250 docs/mo) | 14-day free trial (no credit card required) | ~$635M Acquisition Valuation (~$57M Annual Revenue) |
+| **[DocuWare](https://docuware.com)** | Cloud document management and workflow automation suite digitizing accounts payable, invoice routing, and archival compliance. | ~$25.00/user/mo (Cloud user bundles, est.) | 30-day free trial (DocuWare Cloud; no credit card required, demo setup) | ~$80M–$90M+ Annual Revenue (Ricoh subsidiary) |
+| **[Laserfiche](https://laserfiche.com)** | Enterprise content management (ECM) platform combining intelligent document capture, low-code process automation, and records management. | ~$50.00/user/mo (Starter / Professional Cloud, annual) | 45-day free trial (Laserfiche Cloud; request form required) | ~$60M–$100M+ Annual Revenue (Private) |
 
 
 ## Open-Source GitHub Projects
