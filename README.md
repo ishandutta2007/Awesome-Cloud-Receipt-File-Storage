@@ -51,55 +51,55 @@ The global cloud storage, enterprise content management (ECM), and automated rec
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Immich](https://github.com/immich-app/immich)** [![GitHub stars](https://img.shields.io/github/stars/immich-app/immich?style=social&color=white)](https://github.com/immich-app/immich/stargazers)  
+- **[Immich](https://github.com/immich-app/immich)** [![GitHub_Stars](https://img.shields.io/github/stars/immich-app/immich?style=social&color=white)](https://github.com/immich-app/immich/stargazers)  
   High-performance self-hosted media and mobile receipt/photo backup solution with automatic mobile background sync and visual search.
 
-- **[Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)** [![GitHub stars](https://img.shields.io/github/stars/Stirling-Tools/Stirling-PDF?style=social&color=white)](https://github.com/Stirling-Tools/Stirling-PDF/stargazers)  
+- **[Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)** [![GitHub_Stars](https://img.shields.io/github/stars/Stirling-Tools/Stirling-PDF?style=social&color=white)](https://github.com/Stirling-Tools/Stirling-PDF/stargazers)  
   Locally hosted web application for performing OCR, merging, splitting, compressing, and redacting receipt and invoice PDFs.
 
-- **[Syncthing](https://github.com/syncthing/syncthing)** [![GitHub stars](https://img.shields.io/github/stars/syncthing/syncthing?style=social&color=white)](https://github.com/syncthing/syncthing/stargazers)  
+- **[Syncthing](https://github.com/syncthing/syncthing)** [![GitHub_Stars](https://img.shields.io/github/stars/syncthing/syncthing?style=social&color=white)](https://github.com/syncthing/syncthing/stargazers)  
   Continuous, decentralized peer-to-peer file synchronization utility that keeps folders synchronized across devices without relying on central cloud servers.
 
-- **[Rclone](https://github.com/rclone/rclone)** [![GitHub stars](https://img.shields.io/github/stars/rclone/rclone?style=social&color=white)](https://github.com/rclone/rclone/stargazers)  
+- **[Rclone](https://github.com/rclone/rclone)** [![GitHub_Stars](https://img.shields.io/github/stars/rclone/rclone?style=social&color=white)](https://github.com/rclone/rclone/stargazers)  
   Command-line program to manage, sync, encrypt, and mount files across 70+ cloud storage providers and local filesystems.
 
-- **[AList](https://github.com/alist-org/alist)** [![GitHub stars](https://img.shields.io/github/stars/alist-org/alist?style=social&color=white)](https://github.com/alist-org/alist/stargazers)  
+- **[AList](https://github.com/alist-org/alist)** [![GitHub_Stars](https://img.shields.io/github/stars/alist-org/alist?style=social&color=white)](https://github.com/alist-org/alist/stargazers)  
   File list program supporting multiple cloud and local storage backends, powered by Gin and SolidJS.
 
-- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub_Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   Community-supported document management system that transforms physical receipts and documents into a searchable online archive using Tesseract OCR and ML auto-tagging.
 
-- **[Nextcloud](https://github.com/nextcloud/server)** [![GitHub stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers)  
+- **[Nextcloud](https://github.com/nextcloud/server)** [![GitHub_Stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers)  
   Leading self-hosted content collaboration platform offering enterprise file sync and share, Office integration, and granular privacy controls.
 
-- **[FileBrowser](https://github.com/filebrowser/filebrowser)** [![GitHub stars](https://img.shields.io/github/stars/filebrowser/filebrowser?style=social&color=white)](https://github.com/filebrowser/filebrowser/stargazers)  
+- **[FileBrowser](https://github.com/filebrowser/filebrowser)** [![GitHub_Stars](https://img.shields.io/github/stars/filebrowser/filebrowser?style=social&color=white)](https://github.com/filebrowser/filebrowser/stargazers)  
   Lightweight web-based file manager providing direct browser access, sharing links, and upload portals atop existing local or cloud-mounted directories.
 
-- **[Seafile](https://github.com/haiwen/seafile)** [![GitHub stars](https://img.shields.io/github/stars/haiwen/seafile?style=social&color=white)](https://github.com/haiwen/seafile/stargazers)  
+- **[Seafile](https://github.com/haiwen/seafile)** [![GitHub_Stars](https://img.shields.io/github/stars/haiwen/seafile?style=social&color=white)](https://github.com/haiwen/seafile/stargazers)  
   High-performance, Git-like open-source file syncing and sharing system with built-in end-to-end library encryption and team wikis.
 
-- **[Spliit](https://github.com/spliit-app/spliit)** [![GitHub stars](https://img.shields.io/github/stars/spliit-app/spliit?style=social&color=white)](https://github.com/spliit-app/spliit/stargazers)  
+- **[Spliit](https://github.com/spliit-app/spliit)** [![GitHub_Stars](https://img.shields.io/github/stars/spliit-app/spliit?style=social&color=white)](https://github.com/spliit-app/spliit/stargazers)  
   Free, open-source, self-hostable expense and receipt sharing application for groups and small teams.
 
-- **[Teedy](https://github.com/sismics/docs)** [![GitHub stars](https://img.shields.io/github/stars/sismics/docs?style=social&color=white)](https://github.com/sismics/docs/stargazers)  
+- **[Teedy](https://github.com/sismics/docs)** [![GitHub_Stars](https://img.shields.io/github/stars/sismics/docs?style=social&color=white)](https://github.com/sismics/docs/stargazers)  
   Lightweight, open-source document management system packed with optical character recognition (OCR), full-text search, and workflow routing.
 
-- **[Docspell](https://github.com/eikek/docspell)** [![GitHub stars](https://img.shields.io/github/stars/eikek/docspell?style=social&color=white)](https://github.com/eikek/docspell/stargazers)  
+- **[Docspell](https://github.com/eikek/docspell)** [![GitHub_Stars](https://img.shields.io/github/stars/eikek/docspell?style=social&color=white)](https://github.com/eikek/docspell/stargazers)  
   Personal and small-team document organizer that automatically extracts metadata, dates, and correspondents from scanned receipts and PDFs.
 
-- **[ownCloud Infinite Scale (oCIS)](https://github.com/owncloud/ocis)** [![GitHub stars](https://img.shields.io/github/stars/owncloud/ocis?style=social&color=white)](https://github.com/owncloud/ocis/stargazers)  
+- **[ownCloud Infinite Scale (oCIS)](https://github.com/owncloud/ocis)** [![GitHub_Stars](https://img.shields.io/github/stars/owncloud/ocis?style=social&color=white)](https://github.com/owncloud/ocis/stargazers)  
   Cloud-native, Go-based file sync and share platform designed for high-concurrency enterprise file storage without a traditional SQL database bottleneck.
 
-- **[OpenKM](https://github.com/openkm/document-management-system)** [![GitHub stars](https://img.shields.io/github/stars/openkm/document-management-system?style=social&color=white)](https://github.com/openkm/document-management-system/stargazers)  
+- **[OpenKM](https://github.com/openkm/document-management-system)** [![GitHub_Stars](https://img.shields.io/github/stars/openkm/document-management-system?style=social&color=white)](https://github.com/openkm/document-management-system/stargazers)  
   Enterprise-grade open-source document and records management system supporting metadata indexing, audit trails, and automated workflows.
 
-- **[Papermerge](https://github.com/papermerge/papermerge-core)** [![GitHub stars](https://img.shields.io/github/stars/papermerge/papermerge-core?style=social&color=white)](https://github.com/papermerge/papermerge-core/stargazers)  
+- **[Papermerge](https://github.com/papermerge/papermerge-core)** [![GitHub_Stars](https://img.shields.io/github/stars/papermerge/papermerge-core?style=social&color=white)](https://github.com/papermerge/papermerge-core/stargazers)  
   Open-source document management system designed for archiving and indexing scanned receipts, invoices, and PDFs with OCR.
 
-- **[Receipt Wrangler](https://github.com/Receipt-Wrangler/receipt-wrangler)** [![GitHub stars](https://img.shields.io/github/stars/Receipt-Wrangler/receipt-wrangler?style=social&color=white)](https://github.com/Receipt-Wrangler/receipt-wrangler/stargazers)  
+- **[Receipt Wrangler](https://github.com/Receipt-Wrangler/receipt-wrangler)** [![GitHub_Stars](https://img.shields.io/github/stars/Receipt-Wrangler/receipt-wrangler?style=social&color=white)](https://github.com/Receipt-Wrangler/receipt-wrangler/stargazers)  
   Self-hosted receipt management and expense splitting application featuring OCR receipt scanning, email ingestion, and group tracking.
 
-- **[Alfresco Community Edition](https://github.com/Alfresco/alfresco-community-repo)** [![GitHub stars](https://img.shields.io/github/stars/Alfresco/alfresco-community-repo?style=social&color=white)](https://github.com/Alfresco/alfresco-community-repo/stargazers)  
+- **[Alfresco Community Edition](https://github.com/Alfresco/alfresco-community-repo)** [![GitHub_Stars](https://img.shields.io/github/stars/Alfresco/alfresco-community-repo?style=social&color=white)](https://github.com/Alfresco/alfresco-community-repo/stargazers)  
   Enterprise Content Management (ECM) repository offering CMIS standards compliance, document lifecycle governance, and full-text indexing.
 
 ## 🤝 How to Contribute
