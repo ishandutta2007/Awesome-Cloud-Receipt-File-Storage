@@ -1,7 +1,7 @@
 # Awesome-Cloud-Receipt-File-Storage
 # Awesome-Cloud-Receipt-File-Storage
 
-# Top Cloud Receipt & File Storage Ecosystem
+## Top Cloud Receipt & File Storage Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Cloud File Synchronization, Receipt Capture, OCR Data Extraction & Document Management*  
